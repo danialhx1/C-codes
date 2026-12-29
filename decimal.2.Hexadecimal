@@ -1,0 +1,20 @@
+#include <stdio.h>
+int main(void)
+{
+int n, r, i, a[50];
+char hexdigit[]="0123456789ABCDEF";
+printf("\n Enter the decimal number: ....\t");
+scanf("%d“, &n);
+i=0;
+while(n>0)
+{
+r=n%16;
+a[i]=r;
+i++;
+n=n/16;
+}
+printf("\n Hexadecimal equivalent is...: \t");
+for(--i;i>=0;--i)
+    printf("%c", hexdigit[a[i]]);
+return 0;
+}
